@@ -83,14 +83,14 @@ describe("formatMarkdown", () => {
 
 	it("renders a heading, the aggregate score and one table row per check", () => {
 		const out = formatMarkdown(result);
-		expect(out).toContain("## OSSF Scorecard — foo/bar");
+		expect(out).toContain("## OSSF Scorecard - foo/bar");
 		expect(out).toContain("**Aggregate score: 7.6/10** (2026-11-01)");
 		expect(out).toContain("| Maintained | 10.0 | 30 commits in last 90 days |");
 	});
 
 	it("renders inconclusive scores as a dash and escapes cell content", () => {
 		const out = formatMarkdown(result);
-		expect(out).toContain("| License | — | inconclusive \\| unknown license |");
+		expect(out).toContain("| License | - | inconclusive \\| unknown license |");
 	});
 });
 
@@ -116,7 +116,7 @@ describe("main", () => {
 		const output = readFileSync(outputFile, "utf8");
 		expect(output).toMatch(/score<<SCORECARD_EOF_\w+\n7\.6\n/);
 		expect(output).toContain('"repo":"foo/bar"');
-		expect(readFileSync(summaryFile, "utf8")).toContain("## OSSF Scorecard — foo/bar");
+		expect(readFileSync(summaryFile, "utf8")).toContain("## OSSF Scorecard - foo/bar");
 		rmSync(dir, { recursive: true, force: true });
 	});
 

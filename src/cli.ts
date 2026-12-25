@@ -80,7 +80,7 @@ export function formatTable(result: ScorecardResult): string {
 	const scoreWidth = Math.max(5, ...rows.map((r) => r.score.length));
 
 	const lines = [
-		`${result.repo} — score: ${result.score}/10 (${result.date})`,
+		`${result.repo} - score: ${result.score}/10 (${result.date})`,
 		"",
 		`${"CHECK".padEnd(nameWidth)}  ${"SCORE".padStart(scoreWidth)}  REASON`,
 	];

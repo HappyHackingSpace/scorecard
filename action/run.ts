@@ -63,7 +63,7 @@ function escapeCell(text: string): string {
 
 export function formatMarkdown(result: ScorecardResult): string {
 	const lines = [
-		`## OSSF Scorecard — ${result.repo}`,
+		`## OSSF Scorecard - ${result.repo}`,
 		"",
 		`**Aggregate score: ${result.score}/10** (${result.date})`,
 		"",
@@ -71,7 +71,7 @@ export function formatMarkdown(result: ScorecardResult): string {
 		"|-------|------:|--------|",
 	];
 	for (const check of result.checks) {
-		const score = check.score < 0 ? "—" : check.score.toFixed(1);
+		const score = check.score < 0 ? "-" : check.score.toFixed(1);
 		lines.push(`| ${escapeCell(check.name)} | ${score} | ${escapeCell(check.reason)} |`);
 	}
 	return lines.join("\n");

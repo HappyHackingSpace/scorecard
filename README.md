@@ -83,7 +83,7 @@ The token falls back to the `GITHUB_TOKEN` (then `GH_TOKEN`) environment variabl
 
 ## GitHub Action
 
-A composite action wraps the scorecard so any workflow can score a repository with a plain `GITHUB_TOKEN` — including private repos the token can read:
+A composite action wraps the scorecard so any workflow can score a repository with a plain `GITHUB_TOKEN` - including private repos the token can read:
 
 ```yaml
 permissions:
@@ -111,7 +111,7 @@ jobs:
 | `token` | `${{ github.token }}` | Token for GitHub API calls and the PR comment |
 | `checks` | all 20 | Comma-separated list of checks to run |
 | `comment-pr` | `"false"` | Post/update the score table as a PR comment (`pull_request` events) |
-| `fail-below` | — | Fail the step when the aggregate score is below this threshold (0–10) |
+| `fail-below` | - | Fail the step when the aggregate score is below this threshold (0–10) |
 
 ### Outputs
 

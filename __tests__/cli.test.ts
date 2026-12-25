@@ -56,7 +56,7 @@ describe("formatTable", () => {
 
 	it("renders header, score and one row per check", () => {
 		const out = formatTable(result);
-		expect(out).toContain("foo/bar — score: 7.6/10 (2026-11-01)");
+		expect(out).toContain("foo/bar - score: 7.6/10 (2026-11-01)");
 		expect(out).toContain("CHECK");
 		expect(out).toMatch(/Maintained\s+10\.0\s+30 commits/);
 	});
