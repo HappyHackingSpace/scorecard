@@ -1,5 +1,7 @@
 # @happyhackingspace/scorecard
 
+English · [Kurmancî](README.kmr.md)
+
 Reference implementation of [OSSF Scorecard](https://github.com/ossf/scorecard) in TypeScript.
 
 Computes all 20 OSSF Scorecard checks via the GitHub API directly, without depending on the OSSF public API (which only covers ~1M repos).
